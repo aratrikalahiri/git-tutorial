@@ -1,1 +1,2 @@
 Aratrika
+UChicago Student Resource Guide
